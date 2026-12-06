@@ -1,4 +1,4 @@
-# Curso: Fundamentos de Programación (Código: 213022)
+# Curso: Fundamentos de Programación (Código: 213022_65)
 # Fase 5 - Evaluación Final POA
 # Estudiante: Yajaira Alarcon Mendoza
 # Problema 5: Registro de Horas Semanales y Clasificación de Jornada
